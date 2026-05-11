@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Talking Calculator</string>
+    <string name="mic_description">Voice Input</string>
+</resources>
